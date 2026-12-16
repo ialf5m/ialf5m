@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
-  <img alt="Mohamed Amr (Alf5mDev) — Developer &amp; VibeCoder building digital experiences with code, design &amp; AI" src="profile/cards/header-dark.svg" width="50%" />
+  <img alt="Mohamed Amr (Alf5mDev) — Developer &amp; VibeCoder building digital experiences with code, design &amp; AI" src="profile/cards/header-dark.svg" width="100%" />
 </picture>
 
 <picture>
