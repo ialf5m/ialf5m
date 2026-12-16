@@ -2,7 +2,7 @@
   "username": "ialf5m",
   "headerName": "Alf5mDev",
   "fullName": "Mohamed Amr",
-  "role": "Developer & VibeCoder building digital experiences with code, design & AI",
+  "role": "Developer & VibeCoder — code, design & AI",
   "location": "Muscat, Oman",
   "about": [
     {
@@ -42,25 +42,11 @@
   ],
   "projects": [
     {
-      "name": "alf5mdev-portfolio",
-      "url": "https://github.com/ialf5m/alf5mdev-portfolio",
-      "description": "Creative developer portfolio with 3D Blender visuals & custom motion",
-      "language": "JavaScript",
-      "tags": ["Three.js", "Motion", "3D"]
-    },
-    {
-      "name": "fintech-interface-study",
-      "url": "https://github.com/ialf5m/fintech-interface-study",
-      "description": "Interactive fintech dashboard concept & creative workflow study",
-      "language": "TypeScript",
-      "tags": ["UI", "Fintech", "Design"]
-    },
-    {
-      "name": "vibe-tools-cli",
-      "url": "https://github.com/ialf5m/vibe-tools-cli",
-      "description": "AI-assisted developer workflow & automation toolkit",
-      "language": "JavaScript",
-      "tags": ["AI", "CLI", "Node.js"]
+      "name": "alfakhm-alsagheer",
+      "url": "https://github.com/ialf5m/alfakhm-alsagheer",
+      "description": "Local AI desktop companion with temporary memory & animated avatars",
+      "language": "Python",
+      "tags": ["Python", "AI", "Desktop"]
     },
     {
       "name": "ialf5m",
@@ -68,6 +54,20 @@
       "description": "Animated square-grid GitHub profile README generator",
       "language": "JavaScript",
       "tags": ["SVG", "CSS", "Actions"]
+    },
+    {
+      "name": "alf5mdev-portfolio",
+      "url": "https://alf5mdev.site.je/",
+      "description": "Creative developer portfolio with 3D Blender visuals & motion",
+      "language": "JavaScript",
+      "tags": ["Three.js", "Motion", "3D"]
+    },
+    {
+      "name": "fintech-interface-study",
+      "url": "https://alf5mdev.site.je/#what",
+      "description": "Interactive fintech dashboard concept & creative workflow study",
+      "language": "TypeScript",
+      "tags": ["UI", "Fintech", "Design"]
     }
   ],
   "links": [
