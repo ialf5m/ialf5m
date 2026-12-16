@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
-  <img alt="Mohamed Amr (Alf5mDev) — Developer &amp; VibeCoder building digital experiences with code, design &amp; AI" src="profile/cards/header-dark.svg" width="100%" />
+  <img alt="Mohamed Amr (Alf5mDev) — Developer &amp; VibeCoder — code, design &amp; AI" src="profile/cards/header-dark.svg" width="100%" />
 </picture>
 
 <picture>
@@ -41,25 +41,25 @@
   <img alt="Selected projects" src="profile/cards/projects-heading-dark.svg" width="100%" />
 </picture>
 
-<a href="https://github.com/ialf5m/alf5mdev-portfolio"><picture>
+<a href="https://github.com/ialf5m/alfakhm-alsagheer"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" />
-  <img alt="alf5mdev-portfolio" src="profile/cards/project-0-dark.svg" width="49%" />
-</picture></a>
-<a href="https://github.com/ialf5m/fintech-interface-study"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img alt="fintech-interface-study" src="profile/cards/project-1-dark.svg" width="49%" />
-</picture></a>
-<a href="https://github.com/ialf5m/vibe-tools-cli"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
-  <img alt="vibe-tools-cli" src="profile/cards/project-2-dark.svg" width="49%" />
+  <img alt="alfakhm-alsagheer" src="profile/cards/project-0-dark.svg" width="49%" />
 </picture></a>
 <a href="https://github.com/ialf5m/ialf5m"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
+  <img alt="ialf5m" src="profile/cards/project-1-dark.svg" width="49%" />
+</picture></a>
+<a href="https://alf5mdev.site.je/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
+  <img alt="alf5mdev-portfolio" src="profile/cards/project-2-dark.svg" width="49%" />
+</picture></a>
+<a href="https://alf5mdev.site.je/#what"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="ialf5m" src="profile/cards/project-3-dark.svg" width="49%" />
+  <img alt="fintech-interface-study" src="profile/cards/project-3-dark.svg" width="49%" />
 </picture></a>
 
 <a href="https://www.instagram.com/ialf5m/"><picture>
