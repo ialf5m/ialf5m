@@ -1,1 +1,99 @@
-
+{
+  "username": "ialf5m",
+  "headerName": "Alf5mDev",
+  "fullName": "Mohamed Amr",
+  "role": "Developer & VibeCoder building digital experiences with code, design & AI",
+  "location": "Muscat, Oman",
+  "about": [
+    {
+      "message": "building digital tools & creative web experiences",
+      "date": "today"
+    },
+    {
+      "message": "exploring 3D with Blender & Three.js + AI workflows",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Alf5mDev portfolio with custom 3D & motion",
+      "date": "last month"
+    },
+    {
+      "message": "started crafting interactive web interfaces",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Blender", "icon": "blender" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Framer", "icon": "framer" },
+    { "name": "Expo", "icon": "expo" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Linear", "icon": "linear" },
+    { "name": "Raycast", "icon": "raycast" },
+    { "name": "Cursor", "icon": "cursor" },
+    { "name": "Spotify", "icon": "spotify" }
+  ],
+  "projects": [
+    {
+      "name": "alf5mdev-portfolio",
+      "url": "https://github.com/ialf5m/alf5mdev-portfolio",
+      "description": "Creative developer portfolio with 3D Blender visuals & custom motion",
+      "language": "JavaScript",
+      "tags": ["Three.js", "Motion", "3D"]
+    },
+    {
+      "name": "fintech-interface-study",
+      "url": "https://github.com/ialf5m/fintech-interface-study",
+      "description": "Interactive fintech dashboard concept & creative workflow study",
+      "language": "TypeScript",
+      "tags": ["UI", "Fintech", "Design"]
+    },
+    {
+      "name": "vibe-tools-cli",
+      "url": "https://github.com/ialf5m/vibe-tools-cli",
+      "description": "AI-assisted developer workflow & automation toolkit",
+      "language": "JavaScript",
+      "tags": ["AI", "CLI", "Node.js"]
+    },
+    {
+      "name": "ialf5m",
+      "url": "https://github.com/ialf5m/ialf5m",
+      "description": "Animated square-grid GitHub profile README generator",
+      "language": "JavaScript",
+      "tags": ["SVG", "CSS", "Actions"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@ialf5m",
+      "url": "https://www.instagram.com/ialf5m/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "ialf5m",
+      "url": "https://github.com/ialf5m",
+      "icon": "github"
+    },
+    {
+      "label": "YouTube",
+      "handle": "@ialf5m",
+      "url": "https://www.youtube.com/@ialf5m",
+      "icon": "youtube"
+    },
+    {
+      "label": "Email",
+      "handle": "MO7MD01022@gmail.com",
+      "url": "mailto:MO7MD01022@gmail.com",
+      "icon": "gmail"
+    }
+  ]
+}
